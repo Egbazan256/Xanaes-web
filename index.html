@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xanaes | Desarrollo web</title>
+  <meta name="description" content="Páginas web y herramientas simples para negocios que hoy dependen de WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO: logo y menú de navegación -->
+  <header class="header">
+    <div class="contenedor header__interno">
+      <a href="#inicio" class="logo">Xanaes<span> / Desarrollo web</span></a>
+      <nav class="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajo</a>
+        <a href="#contacto" class="boton boton--chico">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PORTADA: lo primero que ve la persona -->
+    <section class="hero" id="inicio">
+      <div class="contenedor">
+        <p class="etiqueta">Desarrollo web para negocios</p>
+        <h1>Páginas web y herramientas simples para negocios que hoy viven de WhatsApp.</h1>
+        <p class="hero__texto">
+          Te ayudo a mostrar tu negocio en internet, recibir consultas ordenadas
+          y ahorrar tiempo con herramientas hechas a tu medida.
+        </p>
+        <div class="hero__botones">
+          <a href="#contacto" class="boton">Pedir una propuesta</a>
+          <a href="#servicios" class="boton boton--borde">Ver servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <h2>Qué puedo hacer por tu negocio</h2>
+        <p class="seccion__intro">Soluciones simples, rápidas de entregar y fáciles de usar.</p>
+
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <h3>Página web</h3>
+            <p>Una página clara con tus servicios, fotos, horarios, ubicación y botón directo a WhatsApp.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Menú o catálogo digital</h3>
+            <p>Tus productos y precios siempre actualizados, listos para compartir con un link o un código QR.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Herramientas a medida</h3>
+            <p>Cotizadores, formularios de turnos y pequeños sistemas que te ahorran mensajes repetidos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJO -->
+    <section class="seccion seccion--alt" id="proceso">
+      <div class="contenedor">
+        <h2>Cómo trabajo</h2>
+        <p class="seccion__intro">Un proceso corto y sin sorpresas.</p>
+
+        <ol class="pasos">
+          <li><strong>1. Conversamos</strong><span>Me contás qué hace tu negocio y qué necesitás.</span></li>
+          <li><strong>2. Propuesta</strong><span>Recibís precio, plazo y alcance por escrito.</span></li>
+          <li><strong>3. Diseño y desarrollo</strong><span>Armo tu página y la revisamos juntos.</span></li>
+          <li><strong>4. Publicación</strong><span>La dejo online y te enseño a usarla.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACTO: el formulario arma un mensaje de WhatsApp (ver script.js) -->
+    <section class="seccion" id="contacto">
+      <div class="contenedor contenedor--angosto">
+        <h2>Hablemos de tu proyecto</h2>
+        <p class="seccion__intro">Completá estos datos y se abre WhatsApp con el mensaje ya escrito.</p>
+
+        <form id="formulario" class="formulario">
+          <label for="nombre">Tu nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej: Laura" required>
+
+          <label for="negocio">Tipo de negocio</label>
+          <input type="text" id="negocio" name="negocio" placeholder="Ej: peluquería, taller, cafetería" required>
+
+          <label for="necesidad">¿Qué necesitás?</label>
+          <select id="necesidad" name="necesidad">
+            <option>Una página web</option>
+            <option>Un menú o catálogo digital</option>
+            <option>Una herramienta a medida</option>
+            <option>No lo sé todavía, quiero asesoramiento</option>
+          </select>
+
+          <label for="mensaje">Contame un poco más (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+          <button type="submit" class="boton">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <p>© <span id="anio"></span> Xanaes / Desarrollo web</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
